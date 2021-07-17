@@ -28,7 +28,7 @@ Ans. An action helps in bringing back the data from RDD to the local machine. An
 
 Ans. Hadoop distributed file system (HDFS), local file system, and Amazon S3.
 
-** What do you understand by SchemaRDD?**
+**What do you understand by SchemaRDD?**
 
 Ans. SchemaRDD is an RDD that consists of row objects (wrappers around the basic string or integer arrays) with schema information about the type of data in each column.
 
@@ -38,7 +38,7 @@ Spark is a fast, easy-to-use and flexible data processing framework. It has an a
 
 These are some of the popular questions asked in an Apache Spark interview. Always be prepared to answer all types of questions — technical skills, interpersonal, leadership or methodology. If you are someone who has recently started your career in big data, you can always get certified in Apache Spark to get the techniques and skills required to be an expert in the field.
 
-Why should you define your own schema?
+**Why should you define your own schema?**
 Ans: Benefits of user defined schemas include:
 
 Avoiding the extra scan of your data needed to infer the schema

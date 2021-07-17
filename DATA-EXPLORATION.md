@@ -21,3 +21,5 @@ Correlation Analysis
 Dimensionality Reduction
 
 you can look at https://www.kaggle.com/pmarcelino/comprehensive-data-exploration-with-python
+
+https://towardsai.net/p/data-analysis/exploratory-data-analysis-in-python-ebdf643a33f6
